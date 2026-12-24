@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Khouloud Boussaha, ingénieure en informatique et développeuse Full Stack.">
+  <title>Khouloud Boussaha | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b14;--panel:#101626;--panel2:#141d30;--text:#f3f6ff;--muted:#9aa8c2;--purple:#9b7bff;--cyan:#55d6e8;--line:rgba(255,255,255,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(93,67,180,.2),transparent 36%),radial-gradient(ellipse at 0% 35%,rgba(38,148,177,.10),transparent 30%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Space Grotesk";font-weight:700;letter-spacing:-.5px}.brand span{color:var(--purple)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center;min-height:590px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid rgba(85,214,232,.25);border-radius:99px;color:#a9eff6;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:rgba(85,214,232,.06)}
+    .dot{width:7px;height:7px;border-radius:50%;background:#55d6e8;box-shadow:0 0 14px #55d6e8}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(42px,6vw,72px);margin:24px 0 18px}h1 .accent{background:linear-gradient(100deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:650px;color:var(--muted);font-size:18px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;transition:.2s;border:1px solid var(--line)}
+    .btn.primary{background:linear-gradient(110deg,#8061e9,#4bbed2);color:#080b14;border:0}.btn:hover{transform:translateY(-3px);filter:brightness(1.1)}
+    .socials{display:flex;gap:18px;margin-top:25px;color:var(--muted);font-size:14px}.socials a:hover{color:var(--cyan)}
+    .visual{position:relative;display:grid;place-items:center;min-height:330px}.orb{width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4b5ff,#7755d8 40%,#18233c 72%);box-shadow:0 0 90px rgba(137,104,255,.28);display:grid;place-items:center;border:1px solid rgba(255,255,255,.2)}
+    .hero-photo{width:270px;height:330px;object-fit:cover;object-position:center 28%;border-radius:46% 46% 22% 22%;border:2px solid rgba(255,255,255,.22);box-shadow:0 18px 65px rgba(137,104,255,.28)}.initials{font-family:"Space Grotesk";font-size:76px;font-weight:700;color:#fff;text-shadow:0 8px 35px rgba(0,0,0,.3)}.float{position:absolute;background:rgba(16,22,38,.92);border:1px solid var(--line);padding:10px 14px;border-radius:12px;color:#dce5fa;font-size:13px;box-shadow:0 12px 35px rgba(0,0,0,.25)}.f1{top:32px;right:0}.f2{bottom:40px;left:0}.f3{bottom:0;right:25px}
+    section{padding:78px 0}.section-head{margin-bottom:32px}.kicker{color:var(--cyan);font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.section-head h2{font-size:clamp(30px,4vw,43px);margin:10px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(20,29,48,.94),rgba(13,19,33,.94));border:1px solid var(--line);border-radius:18px;padding:26px}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fact{padding:16px;border-radius:13px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.fact strong{display:block;font-family:"Space Grotesk";font-size:19px}.fact span{font-size:12px;color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill h3{font-size:18px;margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;padding:7px 10px;border-radius:8px;background:rgba(155,123,255,.10);border:1px solid rgba(155,123,255,.18);color:#d7ccff}
+    .timeline{display:grid;gap:16px}.job{display:grid;grid-template-columns:190px 1fr;gap:22px;padding:23px 25px;border:1px solid var(--line);border-radius:16px;background:rgba(16,22,38,.72)}.date{color:var(--cyan);font-size:13px;font-weight:700}.job h3{font-size:20px;margin:0 0 4px}.company{color:var(--muted);font-size:14px;margin-bottom:12px}.job ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px}.job li{margin:5px 0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{padding:25px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(20,29,48,.9),rgba(12,17,30,.9));transition:.2s}.project:hover{transform:translateY(-4px);border-color:rgba(155,123,255,.5)}.project-preview{width:100%;display:block;aspect-ratio:1000/560;object-fit:cover;border-radius:11px;border:1px solid var(--line);margin:0 0 18px;background:#101a33}.project-note{font-size:10px;color:#8492ad;margin-top:10px;letter-spacing:.04em;text-transform:uppercase}.project-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(85,214,232,.1);font-size:20px;margin-bottom:17px}.project h3{font-size:20px;margin:0 0 10px}.project p{color:var(--muted);font-size:14px;margin:0 0 15px}.tech{font-size:12px;color:#b9a9ff}
+    .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{padding:22px;border:1px solid var(--line);border-radius:15px;background:rgba(16,22,38,.72)}.edu h3{font-size:18px;margin:0 0 8px}.edu p{margin:0;color:var(--muted);font-size:14px}
+    .contact{background:linear-gradient(120deg,rgba(122,91,222,.18),rgba(49,177,197,.1));border:1px solid var(--line);border-radius:22px;padding:40px;text-align:center}.contact h2{font-size:clamp(30px,4vw,42px);margin:10px 0}.contact p{color:var(--muted)}.contact .actions{justify-content:center}
+    footer{padding:30px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--line);margin-top:70px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 55px}.visual{min-height:270px}.orb{width:210px;height:210px}.hero-photo{width:220px;height:275px}.initials{font-size:62px}.skills{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,1120px)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px;background:#0d1322;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{padding-top:60px}.lead{font-size:16px}.skills,.projects,.about-grid,.edu-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.contact{padding:28px 18px}section{padding:58px 0}.f1{right:-3px}.f2{left:-3px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">KB<span>.</span></a>
+  <div class="navlinks" id="navlinks"><a href="#about">À propos</a><a href="#skills">Compétences</a><a href="#experience">Expériences</a><a href="#projects">Projets</a><a href="#contact">Contact</a></div>
+  <button class="menu" id="menu" aria-label="Ouvrir le menu">☰</button>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Ingénieure en informatique · Tunisie</div>
+      <h1>Bonjour, je suis<br><span class="accent">Khouloud Boussaha.</span></h1>
+      <p class="lead">Ingénieure en Génie Logiciel diplômée d’ESPRIT, orientée développement Full Stack, analyse fonctionnelle et Business Intelligence. J’aime transformer les besoins en solutions logicielles utiles et fiables.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Découvrir mes projets ↗</a><a class="btn" href="Khouloud_BOUSSAHA_CV.pdf" download>Télécharger mon CV ↓</a></div>
+      <div class="socials"><a href="https://github.com/KhouloudBoussaha" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/khouloud-boussaha-a30738216/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:Khouloud.boussahaprof@gmail.com">Email ↗</a></div>
+    </div>
+    <div class="visual"><img class="hero-photo" src="images/khouloud-portrait.jpg" alt="Portrait de Khouloud Boussaha"><div class="float f1">Full Stack Development</div><div class="float f2">Python · JavaScript</div><div class="float f3">Software Engineering</div></div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">01 / À propos</div><h2>Un profil polyvalent, du besoin à la solution.</h2></div>
+    <div class="about-grid">
+      <div class="panel"><p>Je suis ingénieure en informatique diplômée de l’École Supérieure Privée d’Ingénierie et de Technologies (ESPRIT). Mon parcours m’a permis de travailler sur le développement d’applications web, la conception technique, les tests, l’intégration et l’analyse de données. Rigoureuse et curieuse, j’apprécie le travail collaboratif et l’amélioration continue.</p></div>
+      <div class="facts"><div class="fact"><strong>ESPRIT</strong><span>Diplôme national d’ingénieur</span></div><div class="fact"><strong>Full Stack</strong><span>Frontend & Backend</span></div><div class="fact"><strong>BI & Data</strong><span>SQL, KPI, reporting</span></div><div class="fact"><strong>Agile</strong><span>Analyse & collaboration</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="kicker">02 / Compétences</div><h2>Technologies & outils</h2><p>Un socle technique construit à travers mes stages, expériences et projets.</p></div>
+    <div class="skills">
+      <div class="panel"><h3>Frontend</h3><div class="tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React.js</span><span class="tag">Angular</span><span class="tag">Vue.js</span><span class="tag">HTML / CSS</span></div></div>
+      <div class="panel"><h3>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">C#</span></div></div>
+      <div class="panel"><h3>Bases de données</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Oracle</span><span class="tag">SQL / PL-SQL</span></div></div>
+      <div class="panel"><h3>Tests & qualité</h3><div class="tags"><span class="tag">Playwright</span><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">TestNG</span><span class="tag">API Testing</span><span class="tag">SonarQube</span></div></div>
+      <div class="panel"><h3>DevOps & outils</h3><div class="tags"><span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CI/CD</span><span class="tag">Linux</span><span class="tag">Agile</span></div></div>
+      <div class="panel"><h3>BI & analyse</h3><div class="tags"><span class="tag">Odoo</span><span class="tag">SAP</span><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Data Analysis</span><span class="tag">KPI & Reporting</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div class="kicker">03 / Expériences</div><h2>Mon parcours professionnel</h2></div>
+    <div class="timeline">
+      <article class="job"><div class="date">07/2026 — Aujourd’hui</div><div><h3>Consultante BI & analyse fonctionnelle</h3><div class="company">Groupe Bondin et Ben Yedder · Charguia 2, Tunis</div><ul><li>Analyse des besoins métier et formalisation des exigences fonctionnelles et techniques.</li><li>Tests fonctionnels et validation des livrables avant mise en production.</li><li>Extraction et consolidation de données ERP (Odoo, SAP) via SQL ; préparation de jeux de données.</li><li>Conception de tableaux de bord et reportings de suivi des KPI.</li></ul></div></article>
+      <article class="job"><div class="date">01/2025 — 07/2025</div><div><h3>Stage PFE – Plateforme de Gestion PCA</h3><div class="company">Sopra HR Software Tunisie · Lac II, Tunis</div><ul><li>Analyse des besoins, user stories, diagrammes UML et gestion du backlog.</li><li>Développement d’une plateforme web de gestion du cycle de vie d’un Plan de Continuité d’Activité.</li><li>Développement backend avec Node.js, frontend avec React.js et base de données PostgreSQL.</li><li>Développement d’un système de recommandation en Python pour aider à sélectionner un plan de reprise adapté.</li><li>Mise en place d’une pipeline CI/CD avec Jenkins et Docker, tests et qualité du code.</li></ul></div></article>
+      <article class="job"><div class="date">06/2024 — 08/2024</div><div><h3>Stage ingénieur – Plateforme de gestion de projets Agile</h3><div class="company">Ipact Consult Tunisie · Tunis</div><ul><li>Participation à la conception et au développement d’une plateforme de gestion de projets Agile.</li><li>Contribution aux fonctionnalités Scrum : projets, backlogs, sprints, user stories et tâches.</li><li>Développement backend avec Spring Boot et frontend avec Angular ; tests unitaires avec JUnit.</li></ul></div></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="kicker">04 / Projets</div><h2>Quelques réalisations</h2><p>Projets issus de mon parcours académique et de mes expériences. Les liens directs vers les dépôts peuvent être ajoutés lorsqu’ils sont identifiés.</p></div>
+    <div class="projects">
+      <article class="project"><img class="project-preview" src="images/pca-dashboard.svg" alt="Maquette illustrative du tableau de bord de gestion PCA"><h3>Plateforme de Gestion PCA</h3><p>Application web pour gérer les activités critiques, les risques, les ressources, les procédures, les incidents et les plans de reprise.</p><div class="tech">React.js · Node.js · PostgreSQL · Python · Docker · Jenkins</div><div class="project-note">Aperçu conceptuel — maquette illustrative</div></article>
+      <article class="project"><img class="project-preview" src="images/agile-board.svg" alt="Maquette illustrative d'un tableau Scrum"><h3>Plateforme de gestion Agile</h3><p>Plateforme de centralisation des pratiques Agile avec gestion des projets, backlogs, sprints, user stories et tâches.</p><div class="tech">Angular · Spring Boot · MongoDB · JUnit</div><div class="project-note">Aperçu conceptuel — maquette illustrative</div></article>
+      <article class="project"><img class="project-preview" src="images/auction-platform.svg" alt="Maquette illustrative d'une plateforme d'enchères en ligne"><h3>Plateforme d’enchères en ligne</h3><p>Projet Full Stack basé sur une architecture microservices, avec API REST et communication en temps réel.</p><div class="tech">React.js · Node.js · Express · WebSocket · MongoDB</div><div class="project-note">Aperçu conceptuel — maquette illustrative</div></article>
+      <article class="project"><img class="project-preview" src="images/exam-platform.svg" alt="Maquette illustrative d'un système de gestion des examens"><h3>Système de gestion des examens</h3><p>Application permettant la création, la passation et la correction des examens.</p><div class="tech">Laravel · Vue.js · REST APIs</div><div class="project-note">Aperçu conceptuel — maquette illustrative</div></article>
+    </div>
+    <div class="actions"><a class="btn" href="https://github.com/KhouloudBoussaha" target="_blank" rel="noreferrer">Voir mon GitHub ↗</a></div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div class="kicker">05 / Formation & langues</div><h2>Formation</h2></div>
+    <div class="edu-grid">
+      <div class="edu"><h3>Diplôme National d’Ingénieur – Génie Logiciel</h3><p>ESPRIT – École Supérieure Privée d’Ingénierie et de Technologies · 2025</p></div>
+      <div class="edu"><h3>Baccalauréat – Sciences expérimentales</h3><p>Lycée Mixte · Gafsa · 2020</p></div>
+      <div class="edu"><h3>Français</h3><p>Niveau B2</p></div>
+      <div class="edu"><h3>Anglais</h3><p>Niveau B2</p></div>
+      <div class="edu"><h3>Certification</h3><p>ISTQB CTFL – préparation en cours</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact">
+    <div class="kicker">06 / Contact</div><h2>Travaillons ensemble.</h2><p>Vous avez une opportunité ou un projet à discuter ? Je serai ravie d’échanger avec vous.</p>
+    <div class="actions"><a class="btn primary" href="mailto:Khouloud.boussahaprof@gmail.com">M’écrire un email ↗</a><a class="btn" href="https://www.linkedin.com/in/khouloud-boussaha-a30738216/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    <p style="margin-top:22px;font-size:13px">Ariana / Tunis, Tunisie · +216 24 410 338</p>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Khouloud Boussaha</span><span>Conçu avec soin · Portfolio développeuse</span></div></footer>
+<script>
+  const menu = document.getElementById('menu');
+  const links = document.getElementById('navlinks');
+  menu.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
