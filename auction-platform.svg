@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a33"/><stop offset="1" stop-color="#080d1c"/></linearGradient>
+      <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+      <filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+    </defs>
+    <rect width="1000" height="560" rx="24" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1000" height="64" rx="24" fill="#111a30"/>
+    <rect x="0" y="40" width="1000" height="24" fill="#111a30"/>
+    <circle cx="32" cy="32" r="7" fill="#fb7185"/><circle cx="56" cy="32" r="7" fill="#fbbf24"/><circle cx="80" cy="32" r="7" fill="#34d399"/>
+    <text x="120" y="39" fill="#f4f6ff" font-size="22" font-family="Arial" font-weight="700">BidSpace · Plateforme d'enchères</text>
+    <text x="42" y="108" fill="#9baaca" font-size="16" font-family="Arial">Marketplace / Enchères en direct</text>
+    
+    <rect x="34" y="135" width="180" height="350" rx="15" fill="#121e38" stroke="#273657"/>
+    <text x="58" y="175" fill="#a78bfa" font-size="15" font-family="Arial">CATÉGORIES</text>
+    <g fill="#cbd5e1" font-size="16" font-family="Arial"><text x="58" y="220">Toutes les ventes</text><text x="58" y="264">Art & objets</text><text x="58" y="308">Électronique</text><text x="58" y="352">Collections</text><text x="58" y="396">Mes enchères</text></g>
+    <text x="245" y="165" fill="#f4f6ff" font-size="22" font-family="Arial" font-weight="700">Enchères en cours</text>
+    <rect x="240" y="190" width="710" height="295" rx="15" fill="#121e38" stroke="#273657"/>
+    <rect x="265" y="215" width="205" height="175" rx="12" fill="#263653"/><path d="M300 335 L355 250 L415 335 Z" fill="#a78bfa" opacity=".7"/><circle cx="355" cy="280" r="26" fill="#d9c8a4"/><rect x="285" y="350" width="165" height="25" rx="6" fill="#1a2946"/>
+    <text x="495" y="245" fill="#a78bfa" font-size="14" font-family="Arial">LOT #A-104</text><text x="495" y="282" fill="#f4f6ff" font-size="25" font-family="Arial" font-weight="700">Objet de collection</text><text x="495" y="315" fill="#9baaca" font-size="15" font-family="Arial">Vente aux enchères · Offre actuelle</text><text x="495" y="365" fill="#55d6e8" font-size="32" font-family="Arial" font-weight="700">245,00 TND</text>
+    <rect x="495" y="400" width="180" height="48" rx="10" fill="url(#accent)"/><text x="535" y="430" fill="#07101f" font-size="17" font-family="Arial" font-weight="700">Enchérir</text>
+    <rect x="700" y="215" width="220" height="240" rx="12" fill="#172644" stroke="#2b3d63"/><text x="725" y="253" fill="#f4f6ff" font-size="18" font-family="Arial" font-weight="700">Activité en direct</text><g fill="#cbd5e1" font-family="Arial" font-size="14"><text x="725" y="295">Utilisateur A · 245 TND</text><text x="725" y="335">Utilisateur B · 230 TND</text><text x="725" y="375">Utilisateur C · 215 TND</text></g><path d="M725 400H890" stroke="#8b5cf6" stroke-width="3"/>
+
+    <text x="42" y="530" fill="#637391" font-size="13" font-family="Arial">APERÇU CONCEPTUEL — interface illustrative, non issue d'une application en production</text>
+    </svg>
